@@ -11,7 +11,3 @@ Welcome! This repository contains the key documentation for using and integratin
 *   **[UHMEP API Error Codes](./UHMEP_API_ErrorCodes.xlsx)**
     *   Version: 0.5
     *   Last Updated: 27-02-26
-
-* **[Integration Guide](./UHMEP_Integration_guide.pdf)**
-    *   Version: 3.0
-    *   Last Updated: 26-03-2026
